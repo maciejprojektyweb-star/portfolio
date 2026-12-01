@@ -1,7 +1,6 @@
-:HL["/portfolio/_next/static/chunks/169aefcb36eceb33.css","style"]
-:HL["/portfolio/_next/static/chunks/4c228b095de700e8.css","style"]
-:HL["/portfolio/_next/static/chunks/5226f43992597142.css","style"]
-:HC["/",""]
+:HL["/portfolio/_next/static/chunks/e3972eb8548d5740.css","style"]
+:HL["/portfolio/_next/static/chunks/89c4f56371fb98a0.css","style"]
+:HL["/portfolio/_next/static/chunks/4b003caa60e5e332.css","style"]
 :HL["/portfolio/fonty/atkinson-hyperlegible-latin-400-normal.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/portfolio/fonty/atkinson-hyperlegible-latin-ext-400-normal.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-0:{"buildId":"OpYv9PZKBYe515XAze_dL","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"ostrozka","paramType":null,"paramKey":"ostrozka","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+:HL["/portfolio/fonty/atkinson-hyperlegible-latin-ext-400-normal-pl.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+0:{"buildId":"J419tfYAUjoROZFs1CuIf","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"ostrozka","paramType":null,"paramKey":"ostrozka","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
