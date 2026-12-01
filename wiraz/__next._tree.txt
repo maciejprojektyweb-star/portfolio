@@ -1,5 +1,5 @@
-:HL["/portfolio/_next/static/chunks/b402fc645e22d62f.css","style"]
+:HL["/portfolio/_next/static/chunks/169aefcb36eceb33.css","style"]
 :HL["/portfolio/_next/static/chunks/64e4829875e34374.css","style"]
 :HL["/portfolio/_next/static/chunks/5226f43992597142.css","style"]
 :HC["/",""]
-0:{"buildId":"-FGHi1UswjEcnvovD0WPq","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"wiraz","paramType":null,"paramKey":"wiraz","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+0:{"buildId":"OpYv9PZKBYe515XAze_dL","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"wiraz","paramType":null,"paramKey":"wiraz","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}

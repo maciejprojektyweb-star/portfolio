@@ -1,5 +1,7 @@
-:HL["/portfolio/_next/static/chunks/b402fc645e22d62f.css","style"]
-:HL["/portfolio/_next/static/chunks/ed1ae3221a7bd51a.css","style"]
+:HL["/portfolio/_next/static/chunks/169aefcb36eceb33.css","style"]
+:HL["/portfolio/_next/static/chunks/3f1d37a352aa0cc3.css","style"]
 :HL["/portfolio/_next/static/chunks/5226f43992597142.css","style"]
 :HC["/",""]
-0:{"buildId":"-FGHi1UswjEcnvovD0WPq","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"mieta","paramType":null,"paramKey":"mieta","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+:HL["/portfolio/fonty/source-serif-4-latin-opsz-normal.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/portfolio/fonty/source-serif-4-latin-ext-opsz-normal.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+0:{"buildId":"OpYv9PZKBYe515XAze_dL","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"mieta","paramType":null,"paramKey":"mieta","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}

@@ -1,5 +1,9 @@
-:HL["/portfolio/_next/static/chunks/b402fc645e22d62f.css","style"]
-:HL["/portfolio/_next/static/chunks/6d03ce64b504f908.css","style"]
+:HL["/portfolio/_next/static/chunks/169aefcb36eceb33.css","style"]
+:HL["/portfolio/_next/static/chunks/49577181dab7d143.css","style"]
 :HL["/portfolio/_next/static/chunks/5226f43992597142.css","style"]
 :HC["/",""]
-0:{"buildId":"-FGHi1UswjEcnvovD0WPq","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"chwyt","paramType":null,"paramKey":"chwyt","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+:HL["/portfolio/fonty/instrument-sans-latin-wdth-normal.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/portfolio/fonty/instrument-sans-latin-ext-wdth-normal.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/portfolio/fonty/anybody-latin-wdth-normal.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/portfolio/fonty/anybody-latin-ext-wdth-normal.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+0:{"buildId":"OpYv9PZKBYe515XAze_dL","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"chwyt","paramType":null,"paramKey":"chwyt","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
