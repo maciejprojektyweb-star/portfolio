@@ -5,6 +5,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Grafik zmian w Excelu – godziny, nadgodziny i 11 h odpoczynku</title>
 <meta name="description" content="Projekt pokazowy: arkusz Excel do planowania zmian w małym lokalu. Liczy godziny, wymiar, nadgodziny i sprawdza odpoczynek dobowy.">
+<!-- podglad linku -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:site_name" content="Portfolio Macieja">
+<meta property="og:title" content="Grafik zmian w Excelu – godziny, nadgodziny i 11 h odpoczynku">
+<meta property="og:description" content="Projekt pokazowy: arkusz Excel do planowania zmian w małym lokalu. Liczy godziny, wymiar, nadgodziny i sprawdza odpoczynek dobowy.">
+<meta property="og:url" content="https://maciejprojektyweb-star.github.io/portfolio/grafik-zmian.html">
+<meta property="og:image" content="https://maciejprojektyweb-star.github.io/portfolio/img-grafik-zmian.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="1000">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Grafik zmian w Excelu – godziny, nadgodziny i 11 h odpoczynku">
+<meta name="twitter:description" content="Projekt pokazowy: arkusz Excel do planowania zmian w małym lokalu. Liczy godziny, wymiar, nadgodziny i sprawdza odpoczynek dobowy.">
+<meta name="twitter:image" content="https://maciejprojektyweb-star.github.io/portfolio/img-grafik-zmian.jpg">
+<!-- /podglad linku -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
@@ -48,28 +63,26 @@ footer { color: var(--muted); font-size: 15px; padding-block: 48px 32px; }
 <body>
 <!-- pasek portfolio -->
 <style>
-.pf-bar{background:#1D1A17;color:#E9E2D8;font:500 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;position:relative;z-index:40}
-.pf-bar__in{max-width:1180px;margin:0 auto;padding:9px max(16px,env(safe-area-inset-left,0px));display:flex;align-items:center;gap:12px;justify-content:space-between}
-.pf-bar__who{display:flex;align-items:center;gap:10px;min-width:0}
-.pf-bar__mark{flex:none;width:22px;height:22px;border-radius:50%;background:#2A2622;position:relative}
-.pf-bar__mark i{position:absolute;display:block}
-.pf-bar__mark .c{width:9px;height:9px;border-radius:50%;background:#F06A4A;left:4px;top:4px}
-.pf-bar__mark .q{width:7px;height:7px;border-radius:1px;background:#F5C04A;left:10px;top:9px;transform:rotate(14deg)}
-.pf-bar__mark .t{width:0;height:0;border-left:4px solid transparent;border-right:4px solid transparent;border-bottom:7px solid #3FA7A0;left:4px;top:11px}
-.pf-bar__txt{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.pf-bar a{flex:none;color:#1D1A17;background:#F5C04A;text-decoration:none;font-weight:600;padding:5px 12px;border-radius:999px}
-.pf-bar a:hover{background:#FFD36B}
-.pf-bar a:focus-visible{outline:2px solid #fff;outline-offset:2px}
-@media (max-width:560px){.pf-bar__long{display:none}}
+.pf-pasek{background:#131518;color:#A3A9B0;border-bottom:1px solid rgba(255,255,255,.08);font-family:"Geist Variable","Geist",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:13.5px;font-weight:400;line-height:1.45;letter-spacing:normal;text-transform:none;text-align:left;-webkit-font-smoothing:antialiased}
+.pf-pasek__in{box-sizing:border-box;max-width:1440px;margin:0 auto;padding:9px max(16px,env(safe-area-inset-right,0px)) 9px max(16px,env(safe-area-inset-left,0px));display:flex;align-items:baseline;justify-content:space-between;gap:4px 28px}
+.pf-pasek__txt{flex:1 1 auto;min-width:0}
+.pf-pasek .pf-pasek__lbl{color:#F4F2EE;font-weight:600}
+.pf-pasek .pf-pasek__sep{color:#6B727A;margin:0 .55em}
+.pf-pasek a.pf-pasek__a{flex:none;color:#F4F2EE;font-weight:500;text-decoration:none;white-space:nowrap;border-radius:3px;padding:2px 0}
+.pf-pasek a.pf-pasek__a:hover{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.pf-pasek a.pf-pasek__a:focus-visible{outline:2px solid #F4F2EE;outline-offset:3px}
+@media (max-width:720px){
+  .pf-pasek{font-size:13px}
+  .pf-pasek__in{display:block;padding-top:8px;padding-bottom:6px}
+  .pf-pasek__txt{display:inline}
+  .pf-pasek .pf-pasek__lbl{display:block}
+  .pf-pasek .pf-pasek__sep{display:none}
+  .pf-pasek a.pf-pasek__a{display:inline-block;margin-left:10px;padding:3px 0}
+}
+@media (pointer:coarse){.pf-pasek a.pf-pasek__a{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;text-decoration-color:rgba(244,242,238,.45)}}
 </style>
-<div class="pf-bar" role="note">
-  <div class="pf-bar__in">
-    <div class="pf-bar__who"><span class="pf-bar__mark" aria-hidden="true"><i class="c"></i><i class="q"></i><i class="t"></i></span><span class="pf-bar__txt">Projekt pokazowy<span class="pf-bar__long"> z portfolio Macieja – marka i dane są fikcyjne</span></span></div>
-    <a href="./">Wszystkie projekty</a>
-  </div>
-</div>
+<aside id="pf-pasek" class="pf-pasek" aria-label="O projekcie"><div class="pf-pasek__in"><div class="pf-pasek__txt"><strong class="pf-pasek__lbl">Projekt koncepcyjny z portfolio Macieja</strong><span class="pf-pasek__sep" aria-hidden="true">·</span><span class="pf-pasek__co">arkusz Excel liczy godziny i nadgodziny, pilnuje odpoczynku między zmianami</span></div><a class="pf-pasek__a" href="/portfolio/"><span aria-hidden="true">← </span>Wróć do portfolio</a></div></aside>
 <!-- /pasek portfolio -->
-
 <header class="hero">
   <div class="wrap">
     <h1>Grafik zmian w Excelu</h1>

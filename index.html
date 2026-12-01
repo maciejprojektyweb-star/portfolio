@@ -4,7 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Maciej – strony, sklepy i aplikacje webowe</title>
-<meta name="description" content="Portfolio: strony i sklepy internetowe, aplikacje webowe, projekty UX/UI i identyfikacja.">
+<meta name="description" content="Nowe strony i sklepy internetowe oraz poprawki działających stron dla małych firm. Projekty koncepcyjne z opisem, co można na nich zrobić.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:site_name" content="Portfolio Macieja">
+<meta property="og:title" content="Maciej – strony, sklepy i aplikacje webowe">
+<meta property="og:description" content="Nowe strony i sklepy internetowe oraz poprawki działających stron dla małych firm. Projekty koncepcyjne z opisem, co można na nich zrobić.">
+<meta property="og:url" content="https://maciejprojektyweb-star.github.io/portfolio/">
+<meta property="og:image" content="https://maciejprojektyweb-star.github.io/portfolio/img-mieta.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="1000">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Maciej – strony, sklepy i aplikacje webowe">
+<meta name="twitter:description" content="Nowe strony i sklepy internetowe oraz poprawki działających stron dla małych firm. Projekty koncepcyjne z opisem, co można na nich zrobić.">
+<meta name="twitter:image" content="https://maciejprojektyweb-star.github.io/portfolio/img-mieta.jpg">
 <meta name="theme-color" content="#131518">
 <link rel="icon" href="awatar.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -30,20 +43,35 @@ h1 { margin: 0; font-weight: 640; font-size: clamp(40px, 6.2vw, 70px); line-heig
 .sciana img { display: block; width: 340px; height: auto; border-radius: 12px; box-shadow: 0 0 0 1px rgba(255,255,255,.10), 0 24px 48px rgba(0,0,0,.55); }
 .hero::after { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
   background: linear-gradient(90deg, var(--tlo) 0%, var(--tlo) 42%, rgba(19,21,24,.6) 58%, rgba(19,21,24,0) 74%), linear-gradient(180deg, rgba(19,21,24,.5) 0%, rgba(19,21,24,0) 25%, rgba(19,21,24,0) 72%, var(--tlo) 100%); }
-.list { display: grid; gap: 24px; padding-block: 56px 64px; }
+.list { display: grid; gap: 24px; padding-block: 56px 16px; }
+.list--wiecej { grid-template-columns: 1fr 1fr; padding-block: 48px 64px; }
+.list--wiecej .sekcja { grid-column: 1 / -1; }
+.list--wiecej article { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
+.list--wiecej article img { height: auto; aspect-ratio: 16 / 10; }
+.list--wiecej h3 { font-size: 21px; }
+h2.sekcja { margin: 0 0 4px; font-size: 20px; font-weight: 600; line-height: 1.2; letter-spacing: -.01em; color: var(--biel); }
+.kroki { margin-top: 10px; max-width: 520px; }
+.kroki h2 { margin: 0 0 12px; font-size: 15px; font-weight: 560; color: var(--biel); letter-spacing: 0; }
+.kroki ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; counter-reset: k; }
+.kroki li { counter-increment: k; position: relative; padding-left: 40px; color: var(--szary); font-size: 16px; line-height: 1.5; }
+.kroki li::before { content: counter(k); position: absolute; left: 0; top: -1px; width: 26px; height: 26px; border-radius: 50%; border: 1px solid rgba(255,255,255,.18); display: grid; place-items: center; font-size: 13px; font-weight: 600; color: var(--biel); font-variant-numeric: tabular-nums; }
+.kroki b { color: var(--biel); font-weight: 600; }
+.cta { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin-top: 8px; }
+.cta span { color: var(--szary); font-size: 14px; }
+a.btn-cta { margin-top: 0; padding: 13px 20px; }
 article { background: var(--karta); border: 1px solid var(--linia); border-radius: 18px; overflow: hidden; display: grid; grid-template-columns: 1.3fr 1fr; }
 article img { width: 100%; height: 100%; object-fit: cover; display: block; background: var(--tlo); }
 .body { padding: 28px; display: grid; gap: 12px; align-content: start; min-width: 0; }
-h2 { margin: 0; font-size: 24px; font-weight: 620; line-height: 1.15; letter-spacing: -.02em; color: var(--biel); text-wrap: balance; }
+h3 { margin: 0; font-size: 24px; font-weight: 620; line-height: 1.15; letter-spacing: -.02em; color: var(--biel); text-wrap: balance; }
 .body p { margin: 0; color: var(--szary); }
-.tags { display: flex; flex-wrap: wrap; gap: 6px; }
-.tags span { font-size: 13px; font-weight: 500; padding: 3px 10px; border-radius: 999px; border: 1px solid rgba(255,255,255,.12); color: #C9CDD2; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.tags li { font-size: 13px; font-weight: 500; padding: 3px 10px; border-radius: 999px; border: 1px solid rgba(255,255,255,.12); color: #C9CDD2; }
 a.btn { justify-self: start; margin-top: 6px; display: inline-block; padding: 11px 18px; border-radius: 10px; background: var(--biel); color: var(--tlo); text-decoration: none; font-weight: 600; }
 a.btn:hover { background: #FFFFFF; }
 a.btn:focus-visible { outline: 2px solid var(--biel); outline-offset: 3px; }
 footer { color: #858B92; font-size: 14px; padding-bottom: 40px; }
 @media (max-width: 860px) { .sciana { display: none; } .hero::after { display: none; } .hero .wrap { padding-block: 48px 52px; } }
-@media (max-width: 780px) { article { grid-template-columns: 1fr; } .body { padding: 22px; } }
+@media (max-width: 780px) { article { grid-template-columns: 1fr; } .body { padding: 22px; } .list--wiecej { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -52,164 +80,179 @@ footer { color: #858B92; font-size: 14px; padding-bottom: 40px; }
   <div class="wrap">
     <img class="mark" src="awatar.png" alt="" width="56" height="56">
     <p class="pill"><i aria-hidden="true"></i>Przyjmuję nowe zlecenia</p>
-    <h1>Strony, sklepy<br>i aplikacje webowe</h1>
-    <p class="lead">Maciej – projektuję i buduję strony, sklepy i aplikacje webowe dla małych firm. Poniżej wybrane projekty: strony, sklepy, aplikacje, identyfikacja i arkusze.</p>
+    <h1>Strony i sklepy<br>dla małych firm</h1>
+    <p class="lead">Jestem Maciej. Robię nowe strony i sklepy internetowe oraz poprawiam te, które już działają: błędy, formularze, wygląd na telefonie.</p>
+    <section class="kroki" aria-labelledby="kroki-t">
+      <h2 id="kroki-t">Jak wygląda współpraca</h2>
+      <ol>
+        <li><b>Oferta na Useme.</b> Cenę, termin i zakres prac podaję na piśmie, zanim zaczniemy.</li>
+        <li><b>Najpierw strona główna.</b> Pokazuję ją do akceptacji, dopiero potem robię resztę.</li>
+        <li><b>Oddanie.</b> Przekazuję dostępy i pisemną instrukcję, jak samodzielnie zmieniać treści.</li>
+      </ol>
+    </section>
+    <div class="cta"><a class="btn btn-cta" href="https://useme.com/pl/roles/contractor/maciej,715696/">Napisz do mnie na Useme</a><span>Rozmowa i płatność przez serwis Useme.</span></div>
   </div>
 </header>
-<main class="wrap list">
+<main>
+<section class="wrap list" aria-labelledby="wybrane-t">
+  <h2 class="sekcja" id="wybrane-t">Wybrane projekty</h2>
   <article>
-    <img src="img-wiraz.jpg" alt="Sklep z e-rowerem Wiraż z grafitowym rowerem na ciemnym tle na komputerze i telefonie" loading="lazy">
+    <img src="img-mieta.jpg" alt="Strona gabinetu stomatologicznego Mięta z zapisem na wizytę na komputerze i telefonie" loading="lazy">
     <div class="body">
-      <h2>Wiraż – sklep z <span style="white-space:nowrap">e-rowerem</span> i animacją 3D</h2>
-      <p>Rower z Blendera obraca się w wideo na początku strony i rozkłada na części przy przewijaniu. Konfigurator koloru, rozmiaru i dodatków z ceną na żywo, koszyk, kasa w trzech krokach i rezerwacja jazdy próbnej.</p>
-      <div class="tags"><span>Next.js</span><span>GSAP</span><span>Blender</span><span>sklep internetowy</span><span>konfigurator</span></div>
-      <a class="btn" href="wiraz/">Otwórz demo</a>
+      <h3>Mięta – gabinet stomatologiczny z zapisem online</h3>
+      <p>Zapis na wizytę w trzech krokach (zabieg, lekarz, termin) z plikiem do kalendarza, przebieg pierwszej wizyty minuta po minucie, cennik w zakładkach i najbliższe terminy lekarzy.</p>
+      <ul class="tags" aria-label="Co można zrobić na stronie"><li>zapis online</li><li>cennik w zakładkach</li><li>plik do kalendarza</li><li>działa na telefonie</li></ul>
+      <a class="btn" href="mieta/">Zobacz stronę</a>
     </div>
   </article>
   <article>
     <img src="img-wrega.jpg" alt="Strona pracowni kuchni na wymiar Wręga z wideo kuchni na komputerze i telefonie" loading="lazy">
     <div class="body">
-      <h2>Wręga – kuchnie na wymiar</h2>
+      <h3>Wręga – kuchnie na wymiar</h3>
       <p>Wideo kuchni z Blendera, suwak „projekt 3D czy gotowa kuchnia”, konfigurator frontów i blatów, kalkulator ceny oraz zapis na pomiar z wyborem dni.</p>
-      <div class="tags"><span>Next.js</span><span>Tailwind</span><span>Blender</span><span>konfigurator</span><span>kalkulator</span></div>
-      <a class="btn" href="wrega/">Otwórz demo</a>
+      <ul class="tags" aria-label="Co można zrobić na stronie"><li>konfigurator kuchni</li><li>kalkulator ceny</li><li>zapis na pomiar</li><li>działa na telefonie</li></ul>
+      <a class="btn" href="wrega/">Zobacz stronę</a>
     </div>
   </article>
   <article>
-    <img src="img-loza.jpg" alt="Strona winiarni Łoza z kieliszkami wina przy świecach na komputerze i telefonie" loading="lazy">
+    <img src="img-wiraz.jpg" alt="Sklep z e-rowerem Wiraż z grafitowym rowerem na ciemnym tle na komputerze i telefonie" loading="lazy">
     <div class="body">
-      <h2>Łoza – winiarnia z rezerwacją stolika</h2>
-      <p>Wideo przy świecach z Blendera, ujęcia nasuwające się przy przewijaniu, karta win z filtrami, kuchnia do wina, degustacje i rezerwacja stolika z wyborem dnia i godziny.</p>
-      <div class="tags"><span>Next.js</span><span>Tailwind</span><span>Blender</span><span>rezerwacje</span><span>filtry</span></div>
-      <a class="btn" href="loza/">Otwórz demo</a>
-    </div>
-  </article>
-  <article>
-    <img src="img-przedza.jpg" alt="Strona inwestycji Kwartał Przędza z makietą budynku 3D na komputerze i telefonie" loading="lazy">
-    <div class="body">
-      <h2>Kwartał Przędza – inwestycja z makietą 3D</h2>
-      <p>Makieta budynku 3D w przeglądarce z wyborem piętra, wyszukiwarka mieszkań z sortowaniem i rzutami, historia dawnej przędzalni i zapis na prezentację z wyborem dnia i godziny.</p>
-      <div class="tags"><span>Next.js</span><span>Three.js</span><span>3D</span><span>wyszukiwarka mieszkań</span><span>rezerwacje</span></div>
-      <a class="btn" href="przedza/">Otwórz demo</a>
-    </div>
-  </article>
-  <article>
-    <img src="img-teczka.jpg" alt="Panel biura rachunkowego Teczka z pulpitem terminów na komputerze i telefonie" loading="lazy">
-    <div class="body">
-      <h2>Teczka – aplikacja webowa z logowaniem i panelem</h2>
-      <p>Panel dla biura rachunkowego: logowanie z dwiema rolami, pulpit z terminami ZUS, PIT i VAT, klienci z filtrami i kartą klienta, rejestr pism, zadania w kolumnach i raporty z eksportem do CSV.</p>
-      <div class="tags"><span>Next.js</span><span>React</span><span>TypeScript</span><span>panel admina</span><span>CRM</span></div>
-      <a class="btn" href="teczka/">Otwórz demo</a>
-    </div>
-  </article>
-  <article>
-    <img src="img-przebieg.jpg" alt="Serwis ogłoszeń samochodowych Przebieg z listą aut i filtrami na komputerze i telefonie" loading="lazy">
-    <div class="body">
-      <h2>Przebieg – serwis ogłoszeń samochodowych</h2>
-      <p>Katalog aut z filtrami zapisanymi w adresie strony, porównanie trzech aut, historia przebiegu z przeglądów, pomiar lakieru, kalkulator raty i dodawanie ogłoszenia w trzech krokach.</p>
-      <div class="tags"><span>Next.js</span><span>React</span><span>filtry</span><span>katalog</span><span>SVG</span></div>
-      <a class="btn" href="przebieg/">Otwórz demo</a>
-    </div>
-  </article>
-  <article>
-    <img src="img-chwyt.jpg" alt="Identyfikacja wizualna ścianki wspinaczkowej Chwyt z logo na ciemnym tle" loading="lazy">
-    <div class="body">
-      <h2>Chwyt – identyfikacja wizualna i szablony postów</h2>
-      <p>Logo z siatką konstrukcyjną, warianty znaku, kolory, typografia, piktogramy i oznaczenia dróg, materiały firmowe oraz generator postów do social mediów z pobieraniem PNG.</p>
-      <div class="tags"><span>branding</span><span>logo</span><span>grafika wektorowa</span><span>social media</span><span>Canvas</span></div>
-      <a class="btn" href="chwyt/">Otwórz demo</a>
-    </div>
-  </article>
-  <article>
-    <img src="img-ostrozka.jpg" alt="Sklep ogrodniczy Ostróżka z rozmową z asystentem na komputerze i telefonie" loading="lazy">
-    <div class="body">
-      <h2>Ostróżka – sklep ogrodniczy z asystentem</h2>
-      <p>Asystent odpowiada z regulaminu i katalogu, podaje źródło, dobiera rośliny, sprawdza zamówienia i przekazuje trudne sprawy człowiekowi. Pokaz działa bez modelu AI, na bazie wiedzy w przeglądarce.</p>
-      <div class="tags"><span>Next.js</span><span>React</span><span>TypeScript</span><span>chatbot</span></div>
-      <a class="btn" href="ostrozka/">Otwórz demo</a>
-    </div>
-  </article>
-  <article>
-    <img src="img-wyznia.jpg" alt="Strona domów na wynajem Wyżnia na komputerze i telefonie" loading="lazy">
-    <div class="body">
-      <h2>Wyżnia – domy na wynajem w górach</h2>
-      <p>Wizualizacje z Blendera, galeria, kalendarz dostępności z ceną pobytu i opłatą miejscową, rezerwacja oraz mapa okolicy ze szlakami.</p>
-      <div class="tags"><span>Next.js</span><span>Tailwind</span><span>animacje</span><span>Blender</span><span>rezerwacje</span></div>
-      <a class="btn" href="wyznia/">Otwórz demo</a>
-    </div>
-  </article>
-  <article>
-    <img src="img-obsada.jpg" alt="Strona aplikacji Obsada do układania grafiku pracy" loading="lazy">
-    <div class="body">
-      <h2>Obsada – strona aplikacji SaaS</h2>
-      <p>Strona produktu do grafiku pracy: animowany grafik, interaktywne demo układające tydzień dla 7 osób, cennik z kalkulatorem i makieta aplikacji na telefon.</p>
-      <div class="tags"><span>Next.js</span><span>React</span><span>Tailwind</span><span>Motion</span></div>
-      <a class="btn" href="obsada/">Otwórz demo</a>
+      <h3>Wiraż – sklep z <span style="white-space:nowrap">e-rowerem</span> i animacją 3D</h3>
+      <p>Rower z Blendera obraca się w wideo na początku strony i rozkłada na części przy przewijaniu. Konfigurator koloru, rozmiaru i dodatków z ceną na żywo, koszyk, kasa w trzech krokach i rezerwacja jazdy próbnej.</p>
+      <ul class="tags" aria-label="Co można zrobić na stronie"><li>konfigurator roweru</li><li>koszyk i kasa</li><li>rezerwacja jazdy próbnej</li></ul>
+      <a class="btn" href="wiraz/">Zobacz stronę</a>
     </div>
   </article>
   <article>
     <img src="img-kolumna.jpg" alt="Strona biura rachunkowego Kolumna na komputerze i telefonie" loading="lazy">
     <div class="body">
-      <h2>Kolumna – strona biura rachunkowego</h2>
+      <h3>Kolumna – strona biura rachunkowego</h3>
       <p>Elegancka strona lokalnej firmy: kalkulator wyceny księgowości, miesięczny kalendarz terminów (ZUS, PIT, VAT), sekcja KSeF i formularz kontaktowy.</p>
-      <div class="tags"><span>Next.js</span><span>Tailwind</span><span>kalkulator</span><span>RWD</span></div>
-      <a class="btn" href="kolumna/">Otwórz demo</a>
+      <ul class="tags" aria-label="Co można zrobić na stronie"><li>kalkulator ceny</li><li>kalendarz terminów</li><li>formularz kontaktowy</li></ul>
+      <a class="btn" href="kolumna/">Zobacz stronę</a>
     </div>
   </article>
   <article>
-    <img src="img-mieta.jpg" alt="Strona gabinetu stomatologicznego Mięta z zapisem na wizytę na komputerze i telefonie" loading="lazy">
+    <img src="img-wyznia.jpg" alt="Strona domów na wynajem Wyżnia na komputerze i telefonie" loading="lazy">
     <div class="body">
-      <h2>Mięta – gabinet stomatologiczny z zapisem online</h2>
-      <p>Zapis na wizytę w trzech krokach (zabieg, lekarz, termin) z plikiem do kalendarza, przebieg pierwszej wizyty minuta po minucie, cennik w zakładkach i najbliższe terminy lekarzy.</p>
-      <div class="tags"><span>Next.js</span><span>React</span><span>rezerwacje</span><span>RWD</span></div>
-      <a class="btn" href="mieta/">Otwórz demo</a>
+      <h3>Wyżnia – domy na wynajem w górach</h3>
+      <p>Wizualizacje z Blendera, galeria, kalendarz dostępności z ceną pobytu i opłatą miejscową, rezerwacja oraz mapa okolicy ze szlakami.</p>
+      <ul class="tags" aria-label="Co można zrobić na stronie"><li>kalendarz wolnych terminów</li><li>rezerwacja online</li><li>mapa okolicy</li></ul>
+      <a class="btn" href="wyznia/">Zobacz stronę</a>
+    </div>
+  </article>
+  <article>
+    <img src="img-loza.jpg" alt="Strona winiarni Łoza z kieliszkami wina przy świecach na komputerze i telefonie" loading="lazy">
+    <div class="body">
+      <h3>Łoza – winiarnia z rezerwacją stolika</h3>
+      <p>Wideo przy świecach z Blendera, ujęcia nasuwające się przy przewijaniu, karta win z filtrami, kuchnia do wina, degustacje i rezerwacja stolika z wyborem dnia i godziny.</p>
+      <ul class="tags" aria-label="Co można zrobić na stronie"><li>rezerwacja stolika</li><li>karta win z filtrami</li><li>zapisy na degustacje</li></ul>
+      <a class="btn" href="loza/">Zobacz stronę</a>
+    </div>
+  </article>
+  <article>
+    <img src="img-teczka.jpg" alt="Panel biura rachunkowego Teczka z pulpitem terminów na komputerze i telefonie" loading="lazy">
+    <div class="body">
+      <h3>Teczka – aplikacja webowa z logowaniem i panelem</h3>
+      <p>Panel dla biura rachunkowego: logowanie z dwiema rolami, pulpit z terminami ZUS, PIT i VAT, klienci z filtrami i kartą klienta, rejestr pism, zadania w kolumnach i raporty z eksportem do CSV.</p>
+      <ul class="tags" aria-label="Co można zrobić na stronie"><li>logowanie</li><li>klienci i pisma</li><li>zadania</li><li>raporty do pobrania</li></ul>
+      <a class="btn" href="teczka/">Zobacz stronę</a>
+    </div>
+  </article>
+  <article>
+    <img src="img-przebieg.jpg" alt="Serwis ogłoszeń samochodowych Przebieg z listą aut i filtrami na komputerze i telefonie" loading="lazy">
+    <div class="body">
+      <h3>Przebieg – serwis ogłoszeń samochodowych</h3>
+      <p>Katalog aut z filtrami zapisanymi w adresie strony, porównanie trzech aut, historia przebiegu z przeglądów, pomiar lakieru, kalkulator raty i dodawanie ogłoszenia w trzech krokach.</p>
+      <ul class="tags" aria-label="Co można zrobić na stronie"><li>filtry i sortowanie</li><li>porównanie aut</li><li>kalkulator raty</li></ul>
+      <a class="btn" href="przebieg/">Zobacz stronę</a>
+    </div>
+  </article>
+</section>
+<section class="wrap list list--wiecej" aria-labelledby="wiecej-t">
+  <h2 class="sekcja" id="wiecej-t">Więcej projektów</h2>
+  <article>
+    <img src="img-sklep-palarnia.jpg" alt="Sklep palarni kawy Wrzos na komputerze i telefonie" loading="lazy">
+    <div class="body">
+      <h3>Wrzos – sklep internetowy palarni kawy</h3>
+      <p>Lista kaw z filtrami po metodzie parzenia, stopniu palenia, pochodzeniu i cenie, karta produktu, koszyk z progiem darmowej dostawy. Bez płatności.</p>
+      <ul class="tags" aria-label="Co można zrobić na stronie"><li>filtry produktów</li><li>karta produktu</li><li>koszyk</li></ul>
+      <a class="btn" href="sklep-palarnia.html">Zobacz stronę</a>
+    </div>
+  </article>
+  <article>
+    <img src="img-przedza.jpg" alt="Strona inwestycji Kwartał Przędza z makietą budynku 3D na komputerze i telefonie" loading="lazy">
+    <div class="body">
+      <h3>Kwartał Przędza – inwestycja z makietą 3D</h3>
+      <p>Makieta budynku 3D w przeglądarce z wyborem piętra, wyszukiwarka mieszkań z sortowaniem i rzutami, historia dawnej przędzalni i zapis na prezentację z wyborem dnia i godziny.</p>
+      <ul class="tags" aria-label="Co można zrobić na stronie"><li>makieta budynku 3D</li><li>wyszukiwarka mieszkań</li><li>zapis na prezentację</li></ul>
+      <a class="btn" href="przedza/">Zobacz stronę</a>
     </div>
   </article>
   <article>
     <img src="img-pod-lipami.jpg" alt="Strona inwestycji Pod Lipami na komputerze i telefonie" loading="lazy">
     <div class="body">
-      <h2>Pod Lipami – strona inwestycji z wyszukiwarką mieszkań</h2>
+      <h3>Pod Lipami – strona inwestycji z wyszukiwarką mieszkań</h3>
       <p>Interaktywna elewacja (klik w piętro), filtry po pokojach, piętrze, metrażu i cenie, karta mieszkania z rzutem i formularz zapytania.</p>
-      <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>SVG</span><span>RWD</span></div>
-      <a class="btn" href="pod-lipami.html">Otwórz demo</a>
+      <ul class="tags" aria-label="Co można zrobić na stronie"><li>wybór na elewacji</li><li>wyszukiwarka mieszkań</li><li>formularz zapytania</li></ul>
+      <a class="btn" href="pod-lipami.html">Zobacz stronę</a>
     </div>
   </article>
   <article>
-    <img src="img-sklep-palarnia.jpg" alt="Sklep palarni kawy Wrzos na komputerze i telefonie" loading="lazy">
+    <img src="img-ostrozka.jpg" alt="Sklep ogrodniczy Ostróżka z rozmową z asystentem na komputerze i telefonie" loading="lazy">
     <div class="body">
-      <h2>Wrzos – sklep internetowy palarni kawy</h2>
-      <p>Lista kaw z filtrami po metodzie parzenia, stopniu palenia, pochodzeniu i cenie, karta produktu, koszyk z progiem darmowej dostawy. Bez płatności.</p>
-      <div class="tags"><span>sklep internetowy</span><span>JavaScript</span><span>UX</span><span>RWD</span></div>
-      <a class="btn" href="sklep-palarnia.html">Otwórz demo</a>
+      <h3>Ostróżka – sklep ogrodniczy z asystentem</h3>
+      <p>Asystent odpowiada z regulaminu i katalogu, podaje źródło, dobiera rośliny, sprawdza zamówienia i przekazuje trudne sprawy człowiekowi. Pokaz działa bez modelu AI, na bazie wiedzy w przeglądarce.</p>
+      <ul class="tags" aria-label="Co można zrobić na stronie"><li>asystent sklepu</li><li>sprawdzanie zamówienia</li><li>działa na telefonie</li></ul>
+      <a class="btn" href="ostrozka/">Zobacz stronę</a>
+    </div>
+  </article>
+  <article>
+    <img src="img-obsada.jpg" alt="Strona aplikacji Obsada do układania grafiku pracy" loading="lazy">
+    <div class="body">
+      <h3>Obsada – strona aplikacji SaaS</h3>
+      <p>Strona produktu do grafiku pracy: animowany grafik, interaktywne demo układające tydzień dla 7 osób, cennik z kalkulatorem i makieta aplikacji na telefon.</p>
+      <ul class="tags" aria-label="Co można zrobić na stronie"><li>pokaz działania</li><li>kalkulator ceny</li><li>aplikacja na telefon</li></ul>
+      <a class="btn" href="obsada/">Zobacz stronę</a>
+    </div>
+  </article>
+  <article>
+    <img src="img-chwyt.jpg" alt="Identyfikacja wizualna ścianki wspinaczkowej Chwyt z logo na ciemnym tle" loading="lazy">
+    <div class="body">
+      <h3>Chwyt – identyfikacja wizualna i szablony postów</h3>
+      <p>Logo z siatką konstrukcyjną, warianty znaku, kolory, typografia, piktogramy i oznaczenia dróg, materiały firmowe oraz generator postów do social mediów z pobieraniem PNG.</p>
+      <ul class="tags" aria-label="Co można zrobić na stronie"><li>logo i kolory</li><li>materiały firmowe</li><li>generator postów</li></ul>
+      <a class="btn" href="chwyt/">Zobacz stronę</a>
     </div>
   </article>
   <article>
     <img src="img-generator-ofert.jpg" alt="Generator ofert PDF na komputerze i telefonie" loading="lazy">
     <div class="body">
-      <h2>Generator ofert PDF</h2>
+      <h3>Generator ofert PDF</h3>
       <p>Wybór spółki, pozycje z rabatem i stawkami VAT, podgląd A4 na żywo, kwota słownie i pobieranie PDF z polskimi znakami. Szkic zapisuje się w przeglądarce.</p>
-      <div class="tags"><span>JavaScript</span><span>pdfmake</span><span>aplikacja webowa</span></div>
-      <a class="btn" href="generator-ofert.html">Otwórz demo</a>
-    </div>
-  </article>
-  <article>
-    <img src="img-teksty.jpg" alt="Teksty sklepu rowerowego po polsku i angielsku obok siebie" loading="lazy">
-    <div class="body">
-      <h2>Szprycha – teksty sklepu rowerowego PL i EN</h2>
-      <p>Opis kategorii, pięć opisów produktów i metadane SEO po polsku i po angielsku, z frazami kluczowymi i słowniczkiem terminów.</p>
-      <div class="tags"><span>copywriting</span><span>tłumaczenie PL–EN</span><span>SEO</span></div>
-      <a class="btn" href="teksty-szprycha.html">Czytaj teksty</a>
+      <ul class="tags" aria-label="Co można zrobić na stronie"><li>podgląd A4 na żywo</li><li>pobieranie PDF</li><li>zapis szkicu</li></ul>
+      <a class="btn" href="generator-ofert.html">Zobacz stronę</a>
     </div>
   </article>
   <article>
     <img src="img-grafik-zmian.jpg" alt="Arkusz Excel z grafikiem zmian i podsumowaniem godzin" loading="lazy">
     <div class="body">
-      <h2>Grafik zmian w Excelu</h2>
+      <h3>Grafik zmian w Excelu</h3>
       <p>Liczy godziny, wymiar i nadgodziny, zaznacza zmiany bez 11 godzin odpoczynku i sprawdza obsadę o 8:00 i 18:00. Plik do pobrania, bez makr.</p>
-      <div class="tags"><span>Excel</span><span>formuły</span><span>formatowanie warunkowe</span></div>
+      <ul class="tags" aria-label="Co można zrobić na stronie"><li>plik do pobrania</li><li>liczenie nadgodzin</li><li>kontrola odpoczynku</li></ul>
       <a class="btn" href="grafik-zmian.html">Zobacz arkusz</a>
     </div>
   </article>
+  <article>
+    <img src="img-teksty.jpg" alt="Teksty sklepu rowerowego po polsku i angielsku obok siebie" loading="lazy">
+    <div class="body">
+      <h3>Szprycha – teksty sklepu rowerowego PL i EN</h3>
+      <p>Opis kategorii, pięć opisów produktów i metadane SEO po polsku i po angielsku, z frazami kluczowymi i słowniczkiem terminów.</p>
+      <ul class="tags" aria-label="Co można zrobić na stronie"><li>po polsku i angielsku</li><li>opisy produktów</li><li>tytuły do Google</li></ul>
+      <a class="btn" href="teksty-szprycha.html">Czytaj teksty</a>
+    </div>
+  </article>
+</section>
 </main>
 <footer class="wrap">Wszystkie projekty są pokazowe – marki, osoby i dane są fikcyjne.</footer>
 </body>
