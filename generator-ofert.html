@@ -21,9 +21,36 @@
 <meta name="twitter:image" content="https://maciejprojektyweb-star.github.io/portfolio/img-generator-ofert.jpg">
 <!-- /podglad linku -->
 <link rel="icon" href="awatar.png"> <!-- ikona portfolio -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="preload" href="fonty-statyczne/ibm-plex-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonty-statyczne/ibm-plex-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonty-statyczne/ibm-plex-mono-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* Fonts served from this site (fonty-statyczne/README.md): same files and unicode-range as Google Fonts. */
+/* IBM Plex Mono 400 normal, latin-ext */
+@font-face { font-family: 'IBM Plex Mono'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonty-statyczne/ibm-plex-mono-latin-ext-400-normal.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+/* IBM Plex Mono 400 normal, latin */
+@font-face { font-family: 'IBM Plex Mono'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonty-statyczne/ibm-plex-mono-latin-400-normal.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+/* IBM Plex Mono 500 normal, latin-ext */
+@font-face { font-family: 'IBM Plex Mono'; font-style: normal; font-weight: 500; font-display: swap; src: url(fonty-statyczne/ibm-plex-mono-latin-ext-500-normal.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+/* IBM Plex Mono 500 normal, latin */
+@font-face { font-family: 'IBM Plex Mono'; font-style: normal; font-weight: 500; font-display: swap; src: url(fonty-statyczne/ibm-plex-mono-latin-500-normal.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+/* IBM Plex Sans 400 normal, latin-ext */
+@font-face { font-family: 'IBM Plex Sans'; font-style: normal; font-weight: 400; font-stretch: 100%; font-display: swap; src: url(fonty-statyczne/ibm-plex-sans-latin-ext-wght-normal.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+/* IBM Plex Sans 400 normal, latin */
+@font-face { font-family: 'IBM Plex Sans'; font-style: normal; font-weight: 400; font-stretch: 100%; font-display: swap; src: url(fonty-statyczne/ibm-plex-sans-latin-wght-normal.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+/* IBM Plex Sans 500 normal, latin-ext */
+@font-face { font-family: 'IBM Plex Sans'; font-style: normal; font-weight: 500; font-stretch: 100%; font-display: swap; src: url(fonty-statyczne/ibm-plex-sans-latin-ext-wght-normal.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+/* IBM Plex Sans 500 normal, latin */
+@font-face { font-family: 'IBM Plex Sans'; font-style: normal; font-weight: 500; font-stretch: 100%; font-display: swap; src: url(fonty-statyczne/ibm-plex-sans-latin-wght-normal.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+/* IBM Plex Sans 600 normal, latin-ext */
+@font-face { font-family: 'IBM Plex Sans'; font-style: normal; font-weight: 600; font-stretch: 100%; font-display: swap; src: url(fonty-statyczne/ibm-plex-sans-latin-ext-wght-normal.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+/* IBM Plex Sans 600 normal, latin */
+@font-face { font-family: 'IBM Plex Sans'; font-style: normal; font-weight: 600; font-stretch: 100%; font-display: swap; src: url(fonty-statyczne/ibm-plex-sans-latin-wght-normal.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+/* IBM Plex Sans 700 normal, latin-ext */
+@font-face { font-family: 'IBM Plex Sans'; font-style: normal; font-weight: 700; font-stretch: 100%; font-display: swap; src: url(fonty-statyczne/ibm-plex-sans-latin-ext-wght-normal.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+/* IBM Plex Sans 700 normal, latin */
+@font-face { font-family: 'IBM Plex Sans'; font-style: normal; font-weight: 700; font-stretch: 100%; font-display: swap; src: url(fonty-statyczne/ibm-plex-sans-latin-wght-normal.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+</style>
 <style>
 /* Layout: two-pane tool — editable form on the left, live A4 preview on the right; stacks on phones. */
 :root {
@@ -31,7 +58,7 @@
   --panel: #FFFFFF;
   --ink: #15212E;
   --text: #2A3542;
-  --muted: #677382;
+  --muted: #636F7D; /* was #677382: 4.25:1 on --bg, now 4.5:1 */
   --line: #D8DEE5;
   --accent: #1F5FAF;
   --accent-soft: #E3EDF9;
@@ -94,7 +121,7 @@ input:focus, select:focus, textarea:focus { border-color: var(--accent); outline
 .p-title h2 { margin: 0; font-size: 1.8em; color: #111; letter-spacing: -.01em; }
 .p-title div { font-family: var(--mono); font-size: .9em; color: #555; text-align: right; }
 .p-parties { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; font-size: .92em; }
-.p-parties h4 { margin: 0 0 3px; font-size: .75em; text-transform: uppercase; letter-spacing: .08em; color: #888; }
+.p-parties h3 { margin: 0 0 3px; font-size: .75em; text-transform: uppercase; letter-spacing: .08em; color: #767676; }
 .p-table { width: 100%; border-collapse: collapse; font-size: .9em; }
 .p-table th { text-align: left; font-size: .78em; text-transform: uppercase; letter-spacing: .05em; color: #fff; background: var(--co, #1F5FAF); padding: 5px 6px; }
 .p-table td { padding: 5px 6px; border-bottom: 1px solid #E6E6E6; vertical-align: top; }
@@ -105,7 +132,7 @@ input:focus, select:focus, textarea:focus { border-color: var(--accent); outline
 .p-totals span:last-child { font-family: var(--mono); }
 .p-words { font-size: .85em; color: #444; }
 .p-notes { font-size: .88em; color: #333; white-space: pre-line; }
-.p-foot { margin-top: auto; display: flex; justify-content: space-between; gap: 12px; font-size: .78em; color: #777; border-top: 1px solid #E6E6E6; padding-top: 6px; }
+.p-foot { margin-top: auto; display: flex; justify-content: space-between; gap: 12px; font-size: .78em; color: #767676; border-top: 1px solid #E6E6E6; padding-top: 6px; }
 .toast { position: fixed; bottom: max(16px, env(safe-area-inset-bottom, 0px)); left: 50%; transform: translateX(-50%); background: var(--ink); color: #fff; padding: 10px 16px; border-radius: 8px; font-size: 14px; box-shadow: 0 10px 30px -10px rgba(0,0,0,.4); }
 .demo { font-size: 12px; color: var(--muted); text-align: center; padding-bottom: 20px; }
 </style>
@@ -147,7 +174,7 @@ input:focus, select:focus, textarea:focus { border-color: var(--accent); outline
   </div>
 </header>
 
-<div class="layout">
+<main class="layout">
   <form class="form" id="form" autocomplete="off" onsubmit="return false">
     <fieldset>
       <legend>Spółka wystawiająca</legend>
@@ -202,12 +229,10 @@ input:focus, select:focus, textarea:focus { border-color: var(--accent); outline
     <div class="preview-bar"><span>Podgląd A4 – tak wygląda PDF</span><span id="saved"></span></div>
     <div class="paper-box"><div class="paper" id="paper" aria-label="Podgląd oferty"></div></div>
   </div>
-</div>
+</main>
 <p class="demo">Projekt pokazowy – spółki i dane są fikcyjne.</p>
 <div class="toast" id="toast" hidden></div>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.10/pdfmake.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.10/vfs_fonts.min.js"></script>
 <script>
 (function () {
   "use strict";
@@ -321,14 +346,14 @@ input:focus, select:focus, textarea:focus { border-color: var(--accent); outline
   function update() {
     var c = company(), t = totals();
     $("s-net").textContent = money.format(t.net); $("s-vat").textContent = money.format(t.vat); $("s-gross").textContent = money.format(t.gross);
-    var rows = state.items.map(function (it, i) { var l = lineCalc(it); return "<tr><td>" + (i + 1) + "</td><td>" + esc(it.name || "—") + (it.disc ? ' <span style="color:#888">(rabat ' + esc(it.disc) + '%)</span>' : "") + '</td><td class="n">' + esc(it.qty) + " " + esc(it.unit) + '</td><td class="n">' + money.format(+it.price || 0) + '</td><td class="n">' + (it.vat === "zw" ? "zw." : esc(it.vat) + "%") + '</td><td class="n">' + money.format(l.net) + '</td><td class="n">' + money.format(l.gross) + "</td></tr>"; }).join("");
+    var rows = state.items.map(function (it, i) { var l = lineCalc(it); return "<tr><td>" + (i + 1) + "</td><td>" + esc(it.name || "—") + (it.disc ? ' <span style="color:#767676">(rabat ' + esc(it.disc) + '%)</span>' : "") + '</td><td class="n">' + esc(it.qty) + " " + esc(it.unit) + '</td><td class="n">' + money.format(+it.price || 0) + '</td><td class="n">' + (it.vat === "zw" ? "zw." : esc(it.vat) + "%") + '</td><td class="n">' + money.format(l.net) + '</td><td class="n">' + money.format(l.gross) + "</td></tr>"; }).join("");
     var rates = Object.keys(t.byRate).map(function (k) { return "<div><span>VAT " + (k === "zw" ? "zw." : k + "%") + " od " + money.format(r2(t.byRate[k].net)) + "</span><span>" + money.format(r2(t.byRate[k].vat)) + "</span></div>"; }).join("");
     $("paper").style.setProperty("--co", c.color);
     $("paper").innerHTML =
       '<div class="p-top"><div class="p-logo">' + logoSvg(c.color) + esc(c.short) + '</div><div class="p-co">' + esc(c.name) + "<br>" + esc(c.addr) + "<br>NIP " + esc(c.nip) + "<br>" + esc(c.phone) + " · " + esc(c.mail) + "</div></div>" +
       '<div class="p-title"><h2>Oferta</h2><div>nr ' + esc(state.number) + "<br>z dnia " + plDate(state.date) + "<br>ważna do " + plDate(addDays(state.date, state.valid)) + "</div></div>" +
       (state.title ? '<div style="font-weight:600;font-size:1.1em">' + esc(state.title) + "</div>" : "") +
-      '<div class="p-parties"><div><h4>Dla</h4>' + esc(state.client.name || "—") + "<br>" + esc(state.client.address) + (state.client.nip ? "<br>NIP " + esc(state.client.nip) : "") + "<br>" + esc(state.client.contact) + "</div><div><h4>Warunki</h4>Realizacja: " + esc(state.term || "—") + "<br>Płatność: " + esc(state.pay) + "<br>Gwarancja: " + esc(state.warr) + "</div></div>" +
+      '<div class="p-parties"><div><h3>Dla</h3>' + esc(state.client.name || "—") + "<br>" + esc(state.client.address) + (state.client.nip ? "<br>NIP " + esc(state.client.nip) : "") + "<br>" + esc(state.client.contact) + "</div><div><h3>Warunki</h3>Realizacja: " + esc(state.term || "—") + "<br>Płatność: " + esc(state.pay) + "<br>Gwarancja: " + esc(state.warr) + "</div></div>" +
       '<table class="p-table"><thead><tr><th>Lp.</th><th>Nazwa</th><th class="n">Ilość</th><th class="n">Cena netto</th><th class="n">VAT</th><th class="n">Netto</th><th class="n">Brutto</th></tr></thead><tbody>' + rows + "</tbody></table>" +
       '<div class="p-totals"><div><span>Razem netto</span><span>' + money.format(t.net) + "</span></div>" + rates + '<div class="grand"><span>Do zapłaty brutto</span><span>' + zl(t.gross) + "</span></div></div>" +
       '<div class="p-words">Słownie: ' + esc(amountWords(t.gross)) + "</div>" +
@@ -342,7 +367,7 @@ input:focus, select:focus, textarea:focus { border-color: var(--accent); outline
     var body = [[{ text: "Lp.", style: "th" }, { text: "Nazwa", style: "th" }, { text: "Ilość", style: "th", alignment: "right" }, { text: "Cena netto", style: "th", alignment: "right" }, { text: "VAT", style: "th", alignment: "right" }, { text: "Netto", style: "th", alignment: "right" }, { text: "Brutto", style: "th", alignment: "right" }]];
     state.items.forEach(function (it, i) {
       var l = lineCalc(it);
-      body.push([String(i + 1), { text: [it.name || "—", it.disc ? { text: " (rabat " + it.disc + "%)", color: "#888888" } : ""] }, { text: it.qty + " " + it.unit, alignment: "right" }, { text: money.format(+it.price || 0), alignment: "right" }, { text: it.vat === "zw" ? "zw." : it.vat + "%", alignment: "right" }, { text: money.format(l.net), alignment: "right" }, { text: money.format(l.gross), alignment: "right" }]);
+      body.push([String(i + 1), { text: [it.name || "—", it.disc ? { text: " (rabat " + it.disc + "%)", color: "#767676" } : ""] }, { text: it.qty + " " + it.unit, alignment: "right" }, { text: money.format(+it.price || 0), alignment: "right" }, { text: it.vat === "zw" ? "zw." : it.vat + "%", alignment: "right" }, { text: money.format(l.net), alignment: "right" }, { text: money.format(l.gross), alignment: "right" }]);
     });
     var sums = [[{ text: "Razem netto" }, { text: money.format(t.net), alignment: "right" }]];
     Object.keys(t.byRate).forEach(function (k) { sums.push([{ text: "VAT " + (k === "zw" ? "zw." : k + "%") + " od " + money.format(r2(t.byRate[k].net)) }, { text: money.format(r2(t.byRate[k].vat)), alignment: "right" }]); });
@@ -350,7 +375,7 @@ input:focus, select:focus, textarea:focus { border-color: var(--accent); outline
     return {
       pageSize: "A4", pageMargins: [40, 40, 40, 56],
       info: { title: "Oferta " + state.number, author: c.name },
-      footer: function (p, n) { return { columns: [{ text: "Przygotował(a): " + (state.author || "—"), fontSize: 8, color: "#777777" }, { text: c.bank + "   ·   strona " + p + "/" + n, fontSize: 8, color: "#777777", alignment: "right" }], margin: [40, 16, 40, 0] }; },
+      footer: function (p, n) { return { columns: [{ text: "Przygotował(a): " + (state.author || "—"), fontSize: 8, color: "#767676" }, { text: c.bank + "   ·   strona " + p + "/" + n, fontSize: 8, color: "#767676", alignment: "right" }], margin: [40, 16, 40, 0] }; },
       content: [
         { columns: [
           { width: "*", columns: [{ svg: logoSvg(c.color).replace(' aria-hidden="true"', ""), width: 30 }, { text: c.short, fontSize: 16, bold: true, color: c.color, margin: [8, 6, 0, 0] }] },
@@ -360,8 +385,8 @@ input:focus, select:focus, textarea:focus { border-color: var(--accent); outline
         { columns: [{ text: "Oferta", fontSize: 22, bold: true }, { text: "nr " + state.number + "\nz dnia " + plDate(state.date) + "\nważna do " + plDate(addDays(state.date, state.valid)), alignment: "right", fontSize: 9, color: "#555555" }] },
         state.title ? { text: state.title, bold: true, fontSize: 12, margin: [0, 10, 0, 0] } : {},
         { columns: [
-          { stack: [{ text: "DLA", fontSize: 8, color: "#888888", characterSpacing: 1 }, { text: [state.client.name || "—", "\n", state.client.address || "", state.client.nip ? "\nNIP " + state.client.nip : "", "\n", state.client.contact || ""], fontSize: 10 }] },
-          { stack: [{ text: "WARUNKI", fontSize: 8, color: "#888888", characterSpacing: 1 }, { text: "Realizacja: " + (state.term || "—") + "\nPłatność: " + state.pay + "\nGwarancja: " + state.warr, fontSize: 10 }] }
+          { stack: [{ text: "DLA", fontSize: 8, color: "#767676", characterSpacing: 1 }, { text: [state.client.name || "—", "\n", state.client.address || "", state.client.nip ? "\nNIP " + state.client.nip : "", "\n", state.client.contact || ""], fontSize: 10 }] },
+          { stack: [{ text: "WARUNKI", fontSize: 8, color: "#767676", characterSpacing: 1 }, { text: "Realizacja: " + (state.term || "—") + "\nPłatność: " + state.pay + "\nGwarancja: " + state.warr, fontSize: 10 }] }
         ], columnGap: 20, margin: [0, 14, 0, 14] },
         { table: { headerRows: 1, widths: [18, "*", 48, 62, 30, 62, 62], body: body }, layout: { fillColor: function (r) { return r === 0 ? c.color : null; }, hLineColor: function () { return "#E6E6E6"; }, vLineWidth: function () { return 0; }, paddingTop: function () { return 4; }, paddingBottom: function () { return 4; } }, fontSize: 9 },
         { columns: [{ width: "*", text: "" }, { width: 250, table: { widths: ["*", "auto"], body: sums }, layout: "noBorders", fontSize: 10, margin: [0, 12, 0, 0] }] },
@@ -392,5 +417,8 @@ input:focus, select:focus, textarea:focus { border-color: var(--accent); outline
   fillForm();
 })();
 </script>
+<!-- PDF library after the app script and deferred: the form and the A4 preview are drawn before it downloads -->
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.10/pdfmake.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.10/vfs_fonts.min.js"></script>
 </body>
 </html>
